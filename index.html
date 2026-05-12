@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBSE | Class X Result 2026</title>
+    <style>
+        /* CSS Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e9ecef;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .main-container {
+            max-width: 850px;
+            margin: auto;
+            background: #ffffff;
+            border: 1px solid #003366;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            min-height: 500px;
+        }
+
+        .header-top {
+            background-color: #003366;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .header-top img {
+            filter: brightness(0) invert(1);
+        }
+
+        .header-titles h1 { margin: 0; font-size: 22px; text-transform: uppercase; }
+        .header-titles h3 { margin: 5px 0 0 0; font-weight: normal; font-size: 16px; }
+
+        .content-area {
+            padding: 30px;
+        }
+
+        .search-box {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            padding: 25px;
+            border-radius: 5px;
+            max-width: 500px;
+            margin: 20px auto;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        .btn-row {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        button {
+            padding: 10px 25px;
+            cursor: pointer;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-submit { background-color: #003366; color: white; }
+        .btn-submit:hover { background-color: #002244; }
+        .btn-reset { background-color: #6c757d; color: white; }
+
+        /* Result Styles */
+        .result-info {
+            margin: 20px 0;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 10px;
+        }
+
+        .result-info p { margin: 5px 0; font-size: 15px; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th {
+            background-color: #003366;
+            color: white;
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        td {
+            border: 1px solid #dee2e6;
+            padding: 10px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .pass-text {
+            color: #28a745;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .footer-note {
+            font-size: 12px;
+            color: #666;
+            margin-top: 30px;
+            border-top: 1px dotted #ccc;
+            padding-top: 10px;
+        }
+
+        @media print {
+            .btn-row, .header-top img { display: none; }
+            body { background: white; padding: 0; }
+            .main-container { box-shadow: none; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-container">
+    <div class="header-top">
+        <img src="https://www.cbse.gov.in/images/cbse_logo.png" alt="CBSE" width="60">
+        <div class="header-titles">
+            <h1>Central Board of Secondary Education</h1>
+            <h3>Secondary School Examination (Class X) 2026</h3>
+        </div>
+    </div>
+
+    <div class="content-area">
+        <!-- Input Form Section -->
+        <div id="login-form">
+            <div class="search-box">
+                <div class="form-group">
+                    <label>Enter your Roll Number:</label>
+                    <input type="text" id="roll" placeholder="e.g. 12345678">
+                </div>
+                <div class="form-group">
+                    <label>Enter School No.:</label>
+                    <input type="text" id="school" placeholder="e.g. 54321">
+                </div>
+                <div class="form-group">
+                    <label>Enter Date of Birth:</label>
+                    <input type="text" id="dob" placeholder="DD/MM/YYYY">
+                </div>
+                <div class="btn-row">
+                    <button class="btn-submit" onclick="showResult()">Submit</button>
+                    <button class="btn-reset" onclick="location.reload()">Reset</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Display Section -->
+        <div id="result-page" style="display: none;">
+            <div class="result-info">
+                <p><strong>Roll No:</strong> <span id="r-roll"></span></p>
+                <p><strong>Candidate Name:</strong> <span id="r-name">EXAMINATION CANDIDATE</span></p>
+                <p><strong>Mother's Name:</strong> MRS. SEEMA DEVI</p>
+                <p><strong>Father's Name:</strong> MR. RAJESH KUMAR</p>
+                <p><strong>School Name:</strong> GOVT INTER COLLEGE</p>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>SUB CODE</th>
+                        <th>SUBJECT NAME</th>
+                        <th>THEORY</th>
+                        <th>PRACTICAL/IA</th>
+                        <th>TOTAL</th>
+                        <th>GRADE</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>184</td><td>ENGLISH LANG & LIT.</td><td>074</td><td>020</td><td>094</td><td>A1</td></tr>
+                    <tr><td>002</td><td>HINDI COURSE-A</td><td>071</td><td>020</td><td>091</td><td>A1</td></tr>
+                    <tr><td>041</td><td>MATHEMATICS STANDARD</td><td>068</td><td>020</td><td>088</td><td>A2</td></tr>
+                    <tr><td>086</td><td>SCIENCE</td><td>072</td><td>020</td><td>092</td><td>A1</td></tr>
+                    <tr><td>087</td><td>SOCIAL SCIENCE</td><td>075</td><td>020</td><td>095</td><td>A1</td></tr>
+                </tbody>
+            </table>
+
+            <p><strong>Result:</strong> <span class="pass-text">PASS</span></p>
+
+            <div class="btn-row">
+                <button class="btn-submit" onclick="window.print()">Print Result</button>
+                <button class="btn-reset" onclick="location.reload()">Check Another</button>
+            </div>
+
+            <div class="footer-note">
+                Disclaimer: Neither NIC nor CBSE is responsible for any inadvertent error that may have crept in the results being published on NET. The results published on net are for immediate information to the examinees. These cannot be treated as original mark sheets. Original mark sheets have been issued by the Board separately.
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showResult() {
+        var rollVal = document.getElementById('roll').value;
+        if(rollVal.trim() === "") {
+            alert("Please enter a valid Roll Number!");
+            return;
+        }
+        
+        // Input chupao, result dikhao
+        document.getElementById('login-form').style.display = 'none';
+        document.getElementById('result-page').style.display = 'block';
+        
+        // Roll number update karo
+        document.getElementById('r-roll').innerText = rollVal;
+    }
+</script>
+
+</body>
+</html>
